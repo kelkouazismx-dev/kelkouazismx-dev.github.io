@@ -1,0 +1,93 @@
+/* Estil de l'article sobre els gats */
+body {
+  background: linear-gradient(135deg, #f8e6d3, #dceee9 55%, #cbdcf5);
+  color: #273443;
+}
+
+.article {
+  border-top-color: #287c70;
+  --primari: #287c70;
+}
+
+.logo span, .navegacio a:hover {
+  color: #287c70;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.fitxa {
+  overflow: hidden;
+  background: #f0f7f4;
+  border: 1px solid #cce1da;
+  border-radius: 16px;
+}
+
+.fitxa img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.detall {
+  padding: 16px;
+}
+
+.detall h3, .contingut a {
+  color: #21695f;
+}
+
+.detall p {
+  margin-bottom: 0;
+}
+
+.peu {
+  color: #34495a;
+}
+
+.idees {
+  padding-left: 24px;
+}
+
+.navegacio a[aria-current="page"] {
+  color: #21695f;
+  text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+  .capcalera {
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px;
+  }
+  .navegacio {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  .navegacio a {
+    margin-left: 0;
+  }
+  .article {
+    margin: 20px 12px;
+    padding: 22px;
+  }
+  .article h1 {
+    font-size: 1.8rem;
+  }
+  .galeria {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .article {
+    animation: none;
+  }
+}
